@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>assesment</title>
+</head>
+<body>
+    <form>
+        <p id="result">Result here</p>
+        <label for="studentname">Student name</label><br>
+        <input type="text" id="studentname" placeholder="Studnt name"><br><br>
+        <input type="number" id="mathscore" placeholder="math score"><br><br>
+        <input type="number" id="englishscore" placeholder="english score"><br><br>
+    </form>
+    <button id="calculate">Calculate</button><br>
+</body>
+<script>
+ let studentInput = document.getElementryByid("studentname");
+ let mathscoreInput = document.getElementById("mathscore");
+ let englishscoreInput = document.getElementById("englishscore");
+ let calculatebutton = document.getElementById("calculate");
+ let result = document.getElementById("result");
+
+ calculatebutton.addEventListener("click",function(){
+    let studentname = String(studentInput.value);
+    let mathscore = Number(mathscoreInput.value);
+    let englishscore = Number(englishscoreInput.value);
+    let total = mathscore + englishscore;
+    result.textContent = "Total: " + total;
+ });
+
+</script>
+</html>
