@@ -6,8 +6,8 @@ let result = document.getElementById("result");
 calculateButton.addEventListener("click", function() {
          let price = Number(priceInput.value);
          let quantity = Number(quantityInput.value);
-         let total = price * quantity;
-         result.textContent = "Total: " + total;
+         let total = price + quantity;
+         result.textContent = "Output: " + total;
 });
 
 
